@@ -1,0 +1,80 @@
+body {
+
+    background-color: #ffafc8;
+
+    display: grid;
+
+    height: 100vh;
+
+}
+
+h1 {
+
+    text-align: center;
+
+    font-family: "fantasia";
+
+    letter-spacing: 5px;
+
+    font-size: 3rem;
+
+    text-shadow: 2px 2px #0000;
+
+}
+
+img {
+
+    width: 40rem;
+
+    display: block;
+
+    margin: auto;
+
+}
+
+h2{
+
+    text-align: center;
+
+    font-family: "fantasia";
+
+    letter-spacing: 5px;
+
+    font-size: 3rem;
+}
+
+p {
+
+    background-color: #fff;
+
+    padding: 2rem;
+
+    border-radius: 15px;
+
+    width: 80%;
+
+    margin: 2rem;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-weight: 50;
+
+    font-size: 1.1rem;
+
+}
+
+iframe {
+    border-radius: 15px;
+    display: block;
+   margin: auto;
+}
+
+@font-face {
+    font-family: "fantasia";
+    src: url('Fantasia.ttf');
+}
+
+@font-face {
+    font-family: "swee toffe";
+    src: url("Sweet\ Toffee.ttf");
+}
